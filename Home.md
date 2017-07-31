@@ -2,7 +2,8 @@
 ## Proyecto: CicliPointer
 
 * Felipe Bautista
-II'm studying system engineering in Pontificia Universidad Javeriana, i'm doing my 10 semester. i did a emphasis in web programing and now im ending my emphasis in networks and distributed systems. I have knowledge in C++, Java, Javascript, HTML, CSS, PHP, SQL. 
+
+I'm studying system engineering in Pontificia Universidad Javeriana, i'm doing my 10 semester. i did a emphasis in web programing and now im ending my emphasis in networks and distributed systems. I have knowledge in C++, Java, Javascript, HTML, CSS, PHP, SQL. 
 
 
 ***
