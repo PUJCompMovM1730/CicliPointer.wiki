@@ -3,7 +3,7 @@
 
 * Felipe Bautista
 
-I'm studying system engineering in Pontificia Universidad Javeriana, i'm doing my 10 semester. i did a emphasis in web programing and now im ending my emphasis in networks and distributed systems. I have knowledge in C++, Java, Javascript, HTML, CSS, PHP, SQL. 
+I'm studying systems engineering in Pontificia Universidad Javeriana, I'm doing my 10th semester. I did an emphasis in web programing and now I'm ending my emphasis in networks and distributed systems. I have knowledge in C++, Java, Javascript, HTML, CSS, PHP, SQL. 
 
 
 ***
