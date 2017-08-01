@@ -7,6 +7,7 @@ Soy estudiante de ingeniería de sistemas de la Pontificia Universidad Javeriana
 
 ***
 * Alejandra Chacón
+
 Estudiante del 10mo semestre de Ingeniería de Sistemas en la Pontificia Universidad Javeriana.
 Énfasis en Construcción de Software y Sistemas de Información.
 Lenguajes de programación: C++, Java, Javascript, PHP, SQL.
