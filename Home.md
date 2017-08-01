@@ -9,6 +9,7 @@ Soy estudiante de ingeniería de sistemas de la Pontificia Universidad Javeriana
 * Alejandra Chacón
 ***
 * Pablo Gaitan
+
 Soy estudiante de ingeniería de sistemas de la Pontificia Universidad Javeriana, actualmente estoy en décimo semestre y me gradúo al finalizarlo, además trabajo en World Office. Estoy terminando el enfasis de construccion de software y el énfasis de Redes y Sistemas Distribuidos. Los lenguajes de programación que manejo son C++, C, Java, HTML,Typescript, CSS, SQL.
 ***
 * Andrés Rincón 
