@@ -1,2 +1,2 @@
 Casos de Uso:
-* ![](CicliPointer/CU_CicliPointer.PNG.png)
+https://github.com/PUJCompMovM1730/CicliPointer/blob/master/CU_CicliPointer.PNG.png?raw=true
