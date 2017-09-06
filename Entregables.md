@@ -4,3 +4,5 @@
 [[https://github.com/PUJCompMovM1730/CicliPointer/blob/master/ciclipointer.PNG]]
 
 [Diseño](https://marvelapp.com/4ha143d)
+[[https://github.com/PUJCompMovM1730/CicliPointer/blob/master/canvasEstadisticas.PNG]]
+[[https://github.com/PUJCompMovM1730/CicliPointer/blob/master/canvasinteraccionu.PNG]]
