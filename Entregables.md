@@ -7,6 +7,8 @@
 
 (https://marvelapp.com/4ha143d)
 
-
+**Modelo Lean Canvas Estadísticas**
 [[https://github.com/PUJCompMovM1730/CicliPointer/blob/master/canvasEstadisticas.PNG]]
+
+**Modelo Lean Canvas interacción usuario**
 [[https://github.com/PUJCompMovM1730/CicliPointer/blob/master/canvasinteraccionu.PNG]]
