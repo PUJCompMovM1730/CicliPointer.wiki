@@ -12,3 +12,6 @@
 
 **Modelo Lean Canvas interacción usuario**
 [[https://github.com/PUJCompMovM1730/CicliPointer/blob/master/canvasinteraccionu.PNG]]
+
+**Detalle de componente (MockUps)**
+https://marvelapp.com/4ha143d
