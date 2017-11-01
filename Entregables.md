@@ -1,7 +1,10 @@
 **Casos de Uso:**
 [[https://github.com/PUJCompMovM1730/CicliPointer/blob/master/CU_CicliPointer.PNG.png]]
-**Diagrama de Clases:**
+
+**Diagrama de Clases1:**
 [[https://github.com/PUJCompMovM1730/CicliPointer/blob/master/ciclipointer.PNG]]
+**Diagrama de Clases2:**
+[[https://github.com/PUJCompMovM1730/CicliPointer/blob/master/diagrama.PNG]]
 
 **Diseño**
 
