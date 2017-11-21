@@ -5,6 +5,8 @@
 [[https://github.com/PUJCompMovM1730/CicliPointer/blob/master/ciclipointer.PNG]]
 **Diagrama de Clases2:**
 [[https://github.com/PUJCompMovM1730/CicliPointer/blob/master/diagrama.PNG]]
+**Diagrama de Clases3:**
+[[https://github.com/PUJCompMovM1730/CicliPointer/blob/master/diagramaEntrega3.PNG]]
 
 **Diseño**
 
